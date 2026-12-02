@@ -13,4 +13,7 @@ set(CPACK_GENERATOR "TGZ;DEB")
 set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
 set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS YES)
 
+# strip really all Debug symbols
+set(CPACK_STRIP_FILES TRUE)
+
 include(CPack)
