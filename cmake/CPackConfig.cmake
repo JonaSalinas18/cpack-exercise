@@ -8,4 +8,6 @@ set(CPACK_PACKAGE_CONTACT "st199010@stud.uni-stuttgart.de")
 set(CPACK_PACKAGE_MAINTAINERS "Jonatan E. Salinas ${CPACK_PACKAGE_CONTACT}")
 set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/JonaSalinas18/cpack-exercise")
 
+set(CPACK_GENERATOR "TGZ;DEB")
+
 include(CPack)
