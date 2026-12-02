@@ -10,4 +10,7 @@ set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/JonaSalinas18/cpack-exercise"
 
 set(CPACK_GENERATOR "TGZ;DEB")
 
+set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS YES)
+
 include(CPack)
